@@ -1,4 +1,4 @@
 Welcome to the six-management wiki!
 ````
 
-![](https://ibb.co/hW4swnQ https://ibb.co/cw90tzX)
+![](https://i.ibb.co/JqTV2XF/communication.jpg)
