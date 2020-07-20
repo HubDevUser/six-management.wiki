@@ -1,5 +1,5 @@
 Welcome to the six-management wiki!
 ````
 
-
-![](https://github.com/GodofGurus/six-management/blob/master/Architicture.jpg)
+https://ibb.co/hW4swnQ
+https://ibb.co/cw90tzX
